@@ -34,14 +34,14 @@
 ### 使用 npx skills（推荐）
 
 ```bash
-npx skills add <your-github-username>/xuyangsheng-perspective
+npx skills add PluviaLiu/xuyangsheng-perspective
 ```
 
 ### 手动安装
 
 ```bash
 # 克隆仓库
-git clone https://github.com/<your-github-username>/xuyangsheng-perspective.git
+git clone https://github.com/PluviaLiu/xuyangsheng-perspective.git
 
 # 复制到 Claude Code skills 目录
 cp -r xuyangsheng-perspective ~/.claude/skills/
@@ -102,7 +102,6 @@ xuyangsheng-perspective/
 本 Skill 基于以下公开信息提炼：
 
 - 香港中文大学（深圳）2021、2024年入学典礼致辞
-- 清华大学学术报告（2004年）
 - 港中大（深圳）官方网站和办学理念
 - Wikipedia 英文版个人资料
 
